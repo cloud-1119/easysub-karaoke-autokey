@@ -1,0 +1,11 @@
+numpy
+scipy
+soundfile
+onnxruntime
+sudachipy
+sudachidict_core
+pykakasi
+jaconv
+pillow
+fonttools
+imageio-ffmpeg

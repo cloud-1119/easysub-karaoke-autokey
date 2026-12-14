@@ -1,0 +1,25 @@
+[週五 2026/10/09 22:29:47.47] install start 
+PY=py -3 
+Python 3.13.5
+Requirement already satisfied: pip in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (26.2.1)
+Requirement already satisfied: numpy in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from -r requirements.txt (line 1)) (2.5.3)
+Requirement already satisfied: scipy in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from -r requirements.txt (line 2)) (1.18.1)
+Requirement already satisfied: soundfile in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from -r requirements.txt (line 3)) (0.14.0)
+Requirement already satisfied: onnxruntime in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from -r requirements.txt (line 4)) (1.30.0)
+Requirement already satisfied: sudachipy in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from -r requirements.txt (line 5)) (0.7.0)
+Requirement already satisfied: sudachidict_core in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from -r requirements.txt (line 6)) (20260723.1)
+Requirement already satisfied: pykakasi in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from -r requirements.txt (line 7)) (2.3.0)
+Requirement already satisfied: jaconv in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from -r requirements.txt (line 8)) (0.5.0)
+Requirement already satisfied: pillow in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from -r requirements.txt (line 9)) (12.1.0)
+Requirement already satisfied: fonttools in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from -r requirements.txt (line 10)) (4.66.1)
+Requirement already satisfied: cffi>=1.0 in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from soundfile->-r requirements.txt (line 3)) (2.1.1)
+Requirement already satisfied: typing-extensions in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from soundfile->-r requirements.txt (line 3)) (4.15.0)
+Requirement already satisfied: flatbuffers in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from onnxruntime->-r requirements.txt (line 4)) (25.12.19)
+Requirement already satisfied: packaging in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from onnxruntime->-r requirements.txt (line 4)) (25.0)
+Requirement already satisfied: protobuf>=4.25.8 in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from onnxruntime->-r requirements.txt (line 4)) (7.36.2)
+Requirement already satisfied: deprecated in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from pykakasi->-r requirements.txt (line 7)) (3.0.0)
+Requirement already satisfied: pycparser in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from cffi>=1.0->soundfile->-r requirements.txt (line 3)) (3.0)
+Requirement already satisfied: wrapt<3,>=1.16 in C:\Users\user_J\AppData\Local\Programs\Python\Python313\Lib\site-packages (from deprecated->pykakasi->-r requirements.txt (line 7)) (2.5.0)
+PIP_EXIT=0 
+IMPORT_OK onnxruntime 1.30.0 mp3 1.2.2
+[週五 2026/10/09 22:29:49.09] install end 

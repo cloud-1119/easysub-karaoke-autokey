@@ -1,0 +1,6 @@
+# Spectra app data
+.spectra/
+docs/spectra/.vector-search.db*
+__pycache__/
+cache/
+cysub/
